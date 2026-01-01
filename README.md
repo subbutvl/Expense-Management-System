@@ -2,7 +2,7 @@
 
 A comprehensive, feature-rich personal finance management application built with React, TypeScript, and SQLite. Track your expenses, manage accounts, monitor fixed deposits, handle subscriptions, manage properties, track investments, calculate income tax, organize events, and generate detailed financial reports - all while keeping your data completely private and secure.
 
-![Personal Expense Tracker](https://images.pexels.com/photos/4386431/pexels-photo-4386431.jpeg?auto=compress&cs=tinysrgb&w=1200&h=400&fit=crop)
+![Personal Expense Tracker](./screenshot.png)
 
 ## 🌟 Features
 
